@@ -14,7 +14,7 @@ export const metadata = {
   description: 'თანამედროვე ვებსაიტები ბიზნესისთვის რუსთავსა და თბილისში — მზადაა 24–48 საათში. Websites for local businesses in Georgia.',
   alternates: { canonical: '/' },
   openGraph: {
-    type: 'website',
+    type: 'Website',
     locale: 'ka_GE',
     title: 'Digital Studio — ვებსაიტები ბიზნესისთვის',
     description: 'თანამედროვე ვებსაიტები თქვენი ბიზნესისთვის 48 საათში.',
